@@ -1,0 +1,21 @@
+{
+  "name": "stop-slop-fr",
+  "owner": {
+    "name": "Olivier Rafal",
+    "url": "https://github.com/olivier-rafal"
+  },
+  "metadata": {
+    "description": "Le skill stop-slop.fr, distribuable comme plugin."
+  },
+  "plugins": [
+    {
+      "name": "stop-slop-fr",
+      "source": "./",
+      "description": "Supprimer les tics d'écriture LLM de la prose française. Calibré sur la voix WEnvision.",
+      "version": "0.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/olivier-rafal/stop-slop.fr",
+      "keywords": ["écriture", "français", "relecture", "éditorial", "slop"]
+    }
+  ]
+}
