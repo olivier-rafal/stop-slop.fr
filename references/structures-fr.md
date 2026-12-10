@@ -21,6 +21,22 @@ Le pattern le plus répandu dans la prose LLM française. Nier X pour affirmer Y
 
 ---
 
+## Juxtaposition sans lien
+
+Deux phrases courtes côte à côte miment un raisonnement sans l'énoncer. Le lecteur devine un lien que le texte n'a pas écrit.
+
+**Test :** essayer d'insérer "parce que", "bien que" ou "donc" entre les deux. Si un connecteur marche, l'écrire. Si aucun ne marche sans inventer le lien, il n'y a pas de raisonnement : supprimer ou reformuler.
+
+**Avant :**
+> "Le benchmark est saturé. Le modèle échoue en production."
+
+**Après :**
+> "Le modèle échoue en production bien que le benchmark soit saturé : le benchmark ne mesure plus ce qui part en production."
+
+À distinguer de la phrase courte légitime, qui vient d'un fait ou d'une citation (règle 10).
+
+---
+
 ## La structure en N piliers / N axes / N dimensions
 
 Le LLM adore structurer par listes numérotées avec annonce de la liste. La structure doit découler du contenu, pas être annoncée avant.
@@ -148,6 +164,22 @@ Terminer sur une formule qui sonne profond mais ne dit rien.
 | "X n'est plus une option, c'est une nécessité" | Usé |
 
 **À la place :** Terminer sur un fait, un chiffre, une tension non résolue, ou une question qui ouvre vers l'article suivant. Le lecteur n'a pas besoin qu'on lui dise ce qu'il vient de lire.
+
+---
+
+## Lissage
+
+Le défaut symétrique de tous les patterns ci-dessus : une phrase vraie transformée en phrase banale pendant la relecture. Le nettoyage produit ce pattern aussi souvent que le LLM.
+
+**Avant (version de l'auteur, à garder) :**
+> "J'ai décalé la release parce que j'avais sous-estimé la migration."
+
+**Après (à éviter) :**
+> "La release a connu un décalage lié à la complexité de la migration."
+
+Le sujet humain disparaît, la cause devient une propriété du monde, l'aveu devient un constat. C'est exactement ce que les règles sur la voix active et les nominalisations cherchent à éviter — en nettoyant trop vite, on le recrée.
+
+**Règle :** garder la version de l'auteur, avec son sujet humain et sa cause.
 
 ---
 

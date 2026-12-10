@@ -34,6 +34,17 @@ metadata:
 
 11. **Tirets cadratins au compte-gouttes.** Le tiret cadratin (—) est légitime pour une incise ponctuelle ou une reformulation de fin de phrase. Le pattern LLM : une parenthèse explicative dans presque chaque phrase, souvent redondante avec ce qui précède. Deux tirets cadratins par paragraphe, c'est déjà beaucoup. Au-delà, reformuler en phrase séparée si l'incise apporte quelque chose, supprimer si elle paraphrase. Voir [references/examples-fr.md](references/examples-fr.md) exemple 8.
 
+12. **Test du connecteur.** Deux phrases courtes côte à côte ressemblent à un raisonnement sans en être un : "Le benchmark est saturé. Le modèle échoue en production." Essayer d'insérer "parce que", "bien que" ou "donc". Si un connecteur marche, l'écrire. Si aucun ne marche sans inventer le lien, il n'y a pas de raisonnement : supprimer ou reformuler. Voir [references/structures-fr.md](references/structures-fr.md).
+
+## Ce qu'il ne faut pas supprimer
+
+Les règles ci-dessus suppriment. Appliquées à la lettre, elles lissent. Un texte seulement élagué est correct et froid.
+
+- **Les doutes réels.** Retirer une précaution ("probablement", "je pense") quand elle trahit seulement un malaise de l'auteur. La garder quand le doute est réel. Un texte sans aucune hésitation semble écrit par personne.
+- **Les images, l'humour, les phrases rugueuses.** Ne jamais transformer une phrase vraie en phrase banale. "J'ai décalé la release parce que j'avais sous-estimé la migration" ne devient pas "la release a connu un décalage lié à la complexité de la migration". Voir [references/structures-fr.md](references/structures-fr.md).
+- **Réorganiser, pas polir.** Déplacer un paragraphe en tête, faire remonter la phrase enfouie : c'est de la réécriture. Lisser n'en est pas.
+- **Ne rien inventer pour combler.** Quand le nettoyage réclame du vécu absent (une mesure, une anecdote, un avis), poser la question à l'auteur en une ligne — "Qu'avez-vous vu ou mesuré sur ce point ?" — au lieu de l'inventer ou de laisser le paragraphe générique.
+
 ## Vérifications rapides
 
 Avant de livrer un texte :
@@ -49,6 +60,9 @@ Avant de livrer un texte :
 - Des adverbes en -ment ("véritablement", "fondamentalement", "clairement") ? Supprimer ou reformuler.
 - Trois paragraphes suivent-ils le même schéma intro → liste → conclusion ? Casser le pattern.
 - Y a-t-il plus de deux tirets cadratins par paragraphe ? Reformuler les incises redondantes en phrases séparées ou les supprimer.
+- Un paragraphe pourrait-il passer tel quel dans l'article de quelqu'un d'autre sur le même sujet ? L'ancrer sur ce que seul l'auteur apporte (sa mesure, son anecdote, sa prise de position), ou le couper.
+- Une énumération par trois par réflexe (trois adjectifs, trois bénéfices sans chiffre) ? Ne garder que les éléments réels.
+- Le nettoyage a-t-il retiré les images, l'humour ou les doutes légitimes de l'auteur ? Les remettre.
 
 ## Scoring
 
@@ -61,8 +75,9 @@ Noter de 1 à 10 sur chaque dimension :
 | Voix | Active ou passive/nominalisée ? |
 | Confiance | Respecte l'intelligence du lecteur ? |
 | Authenticité | Sonne humain ou généré ? |
+| Singularité | Contient-il quelque chose que seul l'auteur pouvait écrire (mesure, anecdote, prise de position) ? |
 
-En dessous de 35/50 : réviser avant publication.
+En dessous de 42/60 : réviser avant publication.
 
 ## Exemples
 

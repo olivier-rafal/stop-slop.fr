@@ -57,6 +57,8 @@ Puis commiter `.claude/skills/` pour que vos collègues en bénéficient au proc
 
 **Règles phrase à phrase** — Sentence Case, pas de majuscules non justifiées, pas de CTA dans le corps de l'article, acteurs nommés, ouverture sur un fait précis.
 
+**Ce qu'il préserve** — les doutes réels de l'auteur, ses images, son humour, ses phrases rugueuses mais vraies. Nettoyer n'est pas lisser.
+
 ## Scoring
 
 | Dimension | Question |
@@ -66,8 +68,9 @@ Puis commiter `.claude/skills/` pour que vos collègues en bénéficient au proc
 | Voix | Active ou passive/nominalisée ? |
 | Confiance | Respecte l'intelligence du lecteur ? |
 | Authenticité | Sonne humain ou généré ? |
+| Singularité | Contient-il quelque chose que seul l'auteur pouvait écrire ? |
 
-En dessous de 35/50 : réviser avant publication.
+En dessous de 42/60 : réviser avant publication.
 
 ## Licence
 

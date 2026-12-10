@@ -120,6 +120,40 @@ Ces mots annoncent de l'importance sans en fournir la preuve. Supprimer ou rempl
 - "performant" (sans métrique)
 - "avancé" (sans précision)
 
+## Métaphores d'importance
+
+Elles annoncent qu'une chose compte au lieu de dire ce qu'elle fait. Remplacer par ce qui se passe concrètement.
+
+- "socle"
+- "pierre angulaire"
+- "colonne vertébrale"
+- "clé de voûte"
+- "ADN" (de l'entreprise, du produit)
+- "tissu conjonctif"
+- "fer de lance"
+- "pierre à l'édifice"
+- "game changer"
+
+## Autorités invisibles
+
+Une source anonyme ne prouve rien. Citer la source exacte (nom, année, chiffre), ou assumer que c'est l'avis de l'auteur.
+
+- "les études montrent"
+- "selon les experts"
+- "il est prouvé que"
+- "de nombreux spécialistes"
+- "tout le monde s'accorde"
+- "les analystes estiment" (sans nom de cabinet)
+- "on sait aujourd'hui que"
+
+## Triplets réflexes
+
+L'énumération par trois arrive par habitude rythmique, pas parce qu'il y a trois éléments. Ne garder que ceux qui existent.
+
+- Trois adjectifs à la suite : "simple, rapide et efficace", "fiable, scalable et sécurisé"
+- Trois bénéfices énumérés sans données
+- Trois verbes en cascade : "concevoir, déployer et piloter"
+
 ## Meta-commentary WEnvision — dans le CTA, pas dans le corps
 
 Ces formules placent WEnvision au centre au lieu du sujet. Les déplacer dans le bloc CTA de bas de page.
