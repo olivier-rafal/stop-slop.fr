@@ -12,38 +12,40 @@ L'écriture LLM a des patterns. Openers génériques, contrastes binaires, fauss
 
 ```
 stop-slop.fr/
-├── SKILL.md                    # Instructions core
-└── references/
-    ├── phrases-fr.md           # Phrases à supprimer
-    ├── structures-fr.md        # Patterns structurels à éviter
-    └── examples-fr.md          # Paires avant/après
+├── .claude-plugin/
+│   └── plugin.json             # Manifeste du plugin
+└── skills/
+    └── stop-slop-fr/
+        ├── SKILL.md            # Instructions core
+        └── references/
+            ├── phrases-fr.md       # Phrases à supprimer
+            ├── structures-fr.md    # Patterns structurels à éviter
+            └── examples-fr.md      # Paires avant/après
 ```
 
 ## Installation
 
-**Installation globale** (disponible dans tous vos projets) :
+**Depuis la bibliothèque de votre organisation** (Team / Enterprise) : activer `stop-slop-fr` dans Customize > Plugins. Le skill est alors disponible dans le chat, dans le mode agentique et dans Claude Code.
 
-```bash
-git clone https://github.com/olivier-rafal/stop-slop.fr.git ~/.claude/skills/stop-slop-fr
+**Depuis GitHub, dans Claude Code** :
+
+```
+/plugin marketplace add olivier-rafal/stop-slop.fr
+/plugin install stop-slop-fr@stop-slop-fr
 ```
 
-**Installation par projet** (dans le repo de votre choix) :
+**En skill seul**, sans passer par le système de plugins :
 
 ```bash
-git clone https://github.com/olivier-rafal/stop-slop.fr.git .claude/skills/stop-slop-fr
+git clone https://github.com/olivier-rafal/stop-slop.fr.git /tmp/stop-slop && \
+  cp -R /tmp/stop-slop/skills/stop-slop-fr ~/.claude/skills/
 ```
 
-Puis commiter `.claude/skills/` pour que vos collègues en bénéficient au prochain `git pull`.
-
-> Si votre `.gitignore` exclut `.claude/`, ajouter une exception :
-> ```
-> .claude/
-> !.claude/skills/
-> ```
+> **Version 0.1 → 0.2 :** le repo est devenu un plugin et `SKILL.md` a changé de place. Si vous aviez cloné directement dans `~/.claude/skills/stop-slop-fr`, un `git pull` fait disparaître le skill. Réinstaller par une des méthodes ci-dessus.
 
 ## Utilisation
 
-**Claude Code :** ajouter ce dossier comme skill.
+**Claude Code et Claude :** installer le plugin, ou poser le dossier `skills/stop-slop-fr/` dans vos skills.
 
 **Claude Projects :** uploader `SKILL.md` et les fichiers `references/` dans la base de connaissance du projet.
 

@@ -1,0 +1,11 @@
+{
+  "name": "stop-slop-fr",
+  "version": "0.2.0",
+  "description": "Supprimer les tics d'écriture LLM de la prose française. Calibré sur la voix WEnvision.",
+  "author": {
+    "name": "WEnvision / Olivier Rafal"
+  },
+  "homepage": "https://github.com/olivier-rafal/stop-slop.fr",
+  "license": "MIT",
+  "keywords": ["écriture", "français", "relecture", "éditorial", "slop"]
+}
